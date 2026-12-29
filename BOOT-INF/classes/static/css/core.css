@@ -1,0 +1,34 @@
+.toast {
+    position: fixed;
+    bottom: 10%;
+    left: 0;
+    right: 0;
+    margin: auto;
+    text-align: center;
+    display: none;
+    z-index: 10000;
+}
+
+.toast span {
+    padding:10px 20px ;
+    border-radius: .2rem;
+    opacity: 0.8;
+}
+
+.toast .primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: #fff;
+}
+
+.toast .danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: #fff;
+}
+
+.toast .success {
+    background-color: #218838;
+    border-color: #1e7e34;
+    color: #fff;
+}

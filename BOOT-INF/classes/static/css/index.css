@@ -1,0 +1,57 @@
+.container-fluid {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 0;
+}
+
+/*#nav-tool {*/
+    /*margin: 0 2rem;*/
+/*}*/
+
+.nav-item {
+    cursor: pointer;
+    margin-left: 1rem;
+}
+
+#refresh-list {
+    cursor: pointer;
+}
+
+#jar-table {
+    margin-top:3.5rem;
+}
+
+#jar-table td, th {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.fadeIn {
+    animation-duration: 200ms;
+}
+
+.modal {
+    padding: 0;
+}
+
+#log-modal .modal-dialog {
+    width: auto;
+    max-width: 100%;
+    margin: 0;
+    padding: 1.75rem;
+    height: 100%;
+}
+
+#log-modal .modal-content {
+    height: 100%;
+}
+
+#log-modal .modal-body {
+    overflow: scroll;
+    white-space: nowrap;
+    font-family: Consolas, monospace;
+    height: 0;
+}
