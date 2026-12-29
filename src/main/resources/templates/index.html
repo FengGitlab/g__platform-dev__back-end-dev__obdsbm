@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>SpringBoot Manager</title>
+    <link th:href="@{/css/bootstrap.min.css}" rel="stylesheet">
+    <link th:href="@{/css/animate.css}" rel="stylesheet">
+    <link th:href="@{/css/core.css}" rel="stylesheet">
+    <link th:href="@{/css/index.css}" rel="stylesheet">
+    <script th:src="@{/js/jquery.min.js}"></script>
+    <script th:src="@{/js/bootstrap.min.js}"></script>
+    <script th:src="@{/js/core.js}"></script>
+    <script th:src="@{/js/http.js}"></script>
+    <script th:src="@{/js/index.js}"></script>
+</head>
+
+<body>
+<div class="container-fluid">
+    <div class="modal animated fadeIn" id="log-modal" tabindex="-1" role="dialog" aria-labelledby="log-modal"
+         aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Modal title</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                </div>
+                <div class="modal-footer">
+                    <button id="log-save" type="button" class="btn btn-info">保存</button>
+                    <button id="log-refresh" type="button" class="btn btn-primary">刷新</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <nav class="navbar fixed-top navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="">SpringBoot Manager</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#nav-tool"
+                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="nav-tool">
+            <ul class="navbar-nav mr-auto">
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="file-dropdown" role="button"
+                       data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        文件
+                    </a>
+                    <div class="dropdown-menu animated fadeIn">
+                        <a class="dropdown-item" id="a-jar-upload">上传Jar包</a>
+                        <input type="file" id="jar-upload" hidden>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" id="refresh-list">刷新</a>
+                </li>
+            </ul>
+            <form class="form-inline my-2 my-lg-0">
+                <div class="input-group mr-sm-2">
+                    <div class="input-group-prepend">
+                        <span class="input-group-text" id="search-addon">
+                            🔍
+                        </span>
+                    </div>
+                    <input id="jar-search" class="form-control" placeholder="查找" aria-label="Search" aria-describedby="search-addon">
+                </div>
+            </form>
+        </div>
+    </nav>
+    <table id="jar-table" align="center" class="table table-sm">
+        <thead class="thead-light">
+        <tr>
+            <th scope="col" style="width: 35%">工程</th>
+            <th scope="col" style="width: 10%">状态</th>
+            <th scope="col" style="width: 8%">PID</th>
+            <th scope="col" style="width: 8%">CPU</th>
+            <th scope="col" style="width: 8%">MEM</th>
+            <th scope="col" style="width: 8%">RSS</th>
+            <th scope="col" style="width: 8%">TIME</th>
+            <th scope="col" style="width: 15%">操作</th>
+        </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+</div>
+</body>
+</html>
+<script>
+    indexFun.list();
+    indexFun.bind();
+</script>
+
+
